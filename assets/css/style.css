@@ -83,6 +83,10 @@
   background-color: black;
 }
 
+.orcid:hover {
+  color: greenyellow;
+}
+
 /* Buttons - Read Me, Contact Us */
 
 .readme {
